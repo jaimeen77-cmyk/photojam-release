@@ -3,15 +3,15 @@
  "packages": [
   {
    "package": "photojam",
-   "version": "0.6.95-26122604",
+   "version": "0.6.96-26122604",
    "dname": "포토잼",
    "desc": "브라우저로 여는 사진 보정 앱. 사진 계산은 여는 기기 안에서 합니다.",
-   "link": "https://github.com/jaimeen77-cmyk/photojam-release/releases/download/v0.6.95/photojam-nas-0.6.95.spk",
-   "md5": "f488d2ba595716a512ae4ed54b123b72",
+   "link": "https://github.com/jaimeen77-cmyk/photojam-release/releases/download/v0.6.96/photojam-nas-0.6.96.spk",
+   "md5": "eae0e77ccb907999ff574b9d00b4e13c",
    "size": 200570880,
    "maintainer": "photojam",
    "thumbnail": [
-    "https://raw.githubusercontent.com/jaimeen77-cmyk/photojam/868a15e0d932e3c78cf878155992d0dab81e0e36/assets/spk/icon_256.png"
+    "https://raw.githubusercontent.com/jaimeen77-cmyk/photojam/0df8af7b5d3ec2fd96d095ee46764869d2c26d8e/assets/spk/icon_256.png"
    ],
    "snapshot": [],
    "qinst": true,
